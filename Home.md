@@ -5,7 +5,7 @@ Please follow README to install the environment
 
 Put your images into a folder.
 
-Install the annotation tools `[labelme](https://github.com/wkentaro/labelme/tree/main)`
+Install the annotation tools [labelme](https://github.com/wkentaro/labelme/tree/main)
 
 Annotate all the joint and name the class joint. In case there's cobblestone in side those area, annotate the cobblestone and name it other
 For example:
